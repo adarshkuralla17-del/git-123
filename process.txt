@@ -1,2 +1,5 @@
 student record processing module
 intial module logic documentation
+basic validation :
+checking empty fields
+validate roll number
